@@ -1,5 +1,5 @@
 <?php
-
+require_once('book.php');
 $books = [
     1 => [
         'title' => 'The Great Gatsby',

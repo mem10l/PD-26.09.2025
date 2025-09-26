@@ -5,13 +5,9 @@ class Books {
     public $author;
     public $status;
 
-      public function __construct($title, $author, $status) {
-        $this->title = $title;
-        $this->author = $author;
-        $this->status = $status;
-    }
+      
 
-    public function displayBook($id, &$books) {
+    public function displayBook(&$books) {
          foreach ($books as $id => $book) {
                 echo "ID: {$id} // Title: ". $book['title'] . " // Author: " . $book['author']. "// Status: ". $book["status"] . "\n\n";
             }
@@ -55,7 +51,8 @@ while  ($continue == 1) {
 
     switch ($choice) {
         case 1:
-            echo $books->displayBook;
+            $new = new Books($books);
+            echo $new->displayBook($books);
             break;
         case 2:
             echo $books->setStatus;
