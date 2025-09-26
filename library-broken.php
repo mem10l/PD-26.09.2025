@@ -32,9 +32,9 @@ function displayBook($id, $book) {
 
 echo "\n\nWelcome to the Library\n";
 
-$continue = false;
+$continue = 1;
 
-do {
+while  ($continue == 1) {
     echo "\n\n";
     echo "1 - show all books\n";
     echo "2 - show a book\n";
@@ -72,4 +72,4 @@ do {
             echo "Invalid choice\n";
     };
 
-} while ($continue == true);
+}
