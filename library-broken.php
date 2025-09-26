@@ -35,10 +35,6 @@ function deleteBook(&$books) {
     unset($books[$id]);
 }
 
-function displayBook($id, &$book) {
-    echo "ID: {$id} // Title: ". $book['title'] . " // Author: " . $book['author']. "// Status: ". $book["status"] . "\n\n";
-}
-
 
 echo "\n\nWelcome to the Library\n";
 
@@ -56,10 +52,8 @@ while  ($continue == 1) {
 
     switch ($choice) {
         case 1:
-            foreach ($books as $id => $book) {
-                displayBook($id, $book);
-            }
-
+           $new = new Books($books);
+            echo $new->displayBook($books);
             break;
         case 2:
             $id = readline("Enter book id: ");
@@ -72,7 +66,8 @@ while  ($continue == 1) {
             deleteBook($books);
             break;
         case 5:
-            echo setStatus($books);
+            $re = new Books($books);
+            echo $re->setStatus($books);
             break;
         case 6:
             echo "Goodbye!\n";
