@@ -2,15 +2,15 @@
 
 $books = [
     1 => [
-        'title' => 'The Great Gatsby'
+        'title' => 'The Great Gatsby',
         'author' => 'F. Scott Fitzgerald'
-    ]
+    ],
     2 => [
-        'title' => '1984'
+        'title' => '1984',
         'author' => 'George Orwell'
-    ]
+    ],
     3 => [
-        'title' => 'Pride and Prejudice'
+        'title' => 'Pride and Prejudice',
         'author' => 'Jane Austen'
     ]
 ];
@@ -31,6 +31,8 @@ function displayBook($id, $book) {
 
 
 echo "\n\nWelcome to the Library\n";
+
+$continue = false;
 
 do {
     echo "\n\n";
@@ -61,7 +63,7 @@ do {
             break;
         case 5:
             echo "Goodbye!\n";
-            $continue = false;
+            
             break;
         case 13:
             print_r($books); // hidden option to see full $books content
